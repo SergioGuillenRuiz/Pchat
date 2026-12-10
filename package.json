@@ -30,7 +30,7 @@
     "electron-updater": "^6.8.11",
     "hyperdht": "^6.21.0",
     "hyperswarm": "^4.17.2",
-    "koffi": "3.4.0",
+    "koffi": "3.4.1",
     "uiohook-napi": "^1.5.5",
     "x11": "2.3.0"
   },
